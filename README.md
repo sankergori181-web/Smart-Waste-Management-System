@@ -37,3 +37,4 @@ Conclusion
 
 This project demonstrates a simple IoT-based approach to waste level monitoring and helps improve waste collection efficiency.
 \nUpdated for Git activity
+nAdded feature update
